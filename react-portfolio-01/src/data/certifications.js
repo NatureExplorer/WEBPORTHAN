@@ -9,10 +9,19 @@ import leadrship from "../assets/Sertif/Leadership.png";
 import dekorasi from "../assets/Sertif/Dekorasi.png";
 import tugas from "../assets/Sertif/SERTIF DIVISI TUGAS.png";
 import toefl from "../assets/Sertif/toefl.png";
-
+import basic_sql from "../assets/Sertif/SQL_BASIC.png";
+import inter_sql from "../assets/Sertif/SQL_INTER.png";
 
 
 export const certifications = [
+     {
+        title: "SQL (Intermediate)",
+        image: inter_sql
+    },
+    {
+        title: "SQL (Basic)",
+        image: basic_sql
+    },
     {
         title: "Advance Visualization in Power BI",
         image: adv_powerbi
