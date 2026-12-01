@@ -42,7 +42,7 @@ export const heroData = {
         // },
         {
             text: "Download Resume",
-            href: "//drive.google.com/file/d/14eLm7t5RvgizPwu9B6AGEy9JW76b-jIR/view?usp=sharing",
+            href: "//drive.google.com/file/d/1L--HQ_Os2EDDJNBffiRWPONLVWk9axXH/view?usp=sharing",
             variant: "secondary",
             download: true
         }
